@@ -16,6 +16,8 @@ for recipe in recipes:
     for ingredient in recipe['ingredients']:
         assert isinstance(ingredient.get('name'), str) and ingredient['name']
         assert isinstance(ingredient.get('amount'), str)
+    assert isinstance(recipe.get('cookingMethods'), list) and recipe['cookingMethods'], 'Missing cooking methods'
+    assert all(isinstance(m, str) and m.strip() for m in recipe['cookingMethods'])
     if recipe.get('image'):
         path = (root / recipe['image']).resolve()
         assert path.is_relative_to(root / 'images') and path.is_file(), 'Invalid or missing photo'
