@@ -1,5 +1,9 @@
 # 日日食光・食譜管理系統
 
+網站：https://anmy1328.github.io/recipe-collection/
+
+GitHub：https://github.com/anmy1328/recipe-collection
+
 提供食譜內容、照片或影片連結，由 Codex 整理成食材、步驟、分類與來源，再更新此網站。目前已收錄「巧克力厚鬆餅」，依指定 TikTok 影片畫面與字幕核對；未標明的資訊保留待確認，使用原影片縮圖，點擊圖片另開原影片；不儲存或嵌入影片。
 
 ## 本機開啟
@@ -21,4 +25,4 @@
 2. 儲存庫 Settings → Pages → Build and deployment，Source 選擇 GitHub Actions。
 3. 推送 `main` 後，已附的工作流程會驗證資料並發布網站。
 
-目前尚未建立遠端儲存庫或發布。GitHub Pages 網站可公開瀏覽，只放入適合公開的內容與照片。只有 `_site` 內挑選過的網站、資料與圖片會部署。
+此專案使用 GitHub Actions 發布至 GitHub Pages。GitHub Pages 網站可公開瀏覽，只放入適合公開的內容與照片。只有 `_site` 內挑選過的網站、資料與圖片會部署。
