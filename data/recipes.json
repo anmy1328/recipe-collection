@@ -74,7 +74,10 @@
       "流心",
       "甜點"
     ],
-    "imageKind": "video-thumbnail"
+    "imageKind": "video-thumbnail",
+    "cookingMethods": [
+      "平底鍋"
+    ]
   },
   {
     "id": "soy-paper-chicken-wings",
@@ -165,6 +168,89 @@
       "醬香紙包雞翅",
       "金針菇",
       "杏鮑菇"
+    ],
+    "cookingMethods": [
+      "微波爐"
+    ]
+  },
+  {
+    "id": "pumpkin-yam-oat-porridge",
+    "title": "南瓜山藥燕麥粥",
+    "category": "主食",
+    "description": "以南瓜、山藥搭配銀耳、紅棗與燕麥煮粥，加入蛋液，起鍋前撒上枸杞。",
+    "image": "images/pumpkin-yam-oat-porridge.jpg",
+    "imageKind": "video-thumbnail",
+    "yield": "原影片未標明人份",
+    "totalMinutes": null,
+    "timeLabel": "水滾後先煮 10 分鐘，另加備料及蛋液加熱",
+    "addedAt": "2026-12-25",
+    "cookingMethods": [
+      "鍋煮"
+    ],
+    "ingredients": [
+      {
+        "name": "南瓜",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "山藥",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "銀耳（白木耳）",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "紅棗",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "燕麥片",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "雞蛋",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "枸杞",
+        "amount": "原影片未標明用量"
+      },
+      {
+        "name": "水",
+        "amount": "原影片未標明用量"
+      }
+    ],
+    "steps": [
+      "將南瓜與山藥處理成細絲；準備銀耳、紅棗、燕麥片、蛋液與枸杞。影片未提供各項用量。",
+      "鍋中加入水、南瓜、山藥、銀耳、紅棗與燕麥片，依影片字幕，水滾後先煮 10 分鐘。",
+      "倒入蛋液並攪拌，繼續加熱至蛋液熟透；影片未標明這一段加熱時間。",
+      "起鍋前撒上枸杞，盛碗食用。"
+    ],
+    "notes": [
+      "依「朴哥哥愛分享美食食譜」Facebook 原貼文，以及影片可見材料、動作和字幕整理；未進行語音轉錄。",
+      "影片未標明食材重量、水量、雞蛋數量、人份或銀耳預處理方式，因此不自行填入。",
+      "字幕標示「水開先煮 10 分鐘」，這不是含備料在內的總料理時間。",
+      "補充操作建議：若使用乾銀耳，先依包裝說明泡發、處理，再使用；原影片未交代乾濕種類。",
+      "影片雖使用有機燕麥產品，食材表以燕麥片記錄，不加入品牌或未經查核的保健功效。",
+      "縮圖使用原影片封面，點擊圖片可開啟 Facebook 原影片；系統不保存影片。"
+    ],
+    "source": {
+      "url": "https://www.facebook.com/reel/1578455980969824",
+      "sharedUrl": "https://www.facebook.com/share/r/1DHGT2474Y/?mibextid=wwXIfr",
+      "author": "朴哥哥愛分享美食食譜",
+      "durationSeconds": 25.5,
+      "method": "原貼文、影片畫面與字幕核對"
+    },
+    "tags": [
+      "南瓜",
+      "山藥",
+      "燕麥",
+      "粥",
+      "早餐",
+      "銀耳",
+      "白木耳",
+      "蛋花"
     ]
   }
 ]
